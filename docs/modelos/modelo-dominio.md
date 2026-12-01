@@ -38,7 +38,7 @@ Pendiente. Imagen prevista: `clases-dominio-gestion-datos-salud.png`. Fuente pri
 
 ### 3.5 Gestión de publicaciones de salud
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-publicaciones-salud.png`. Fuente principal: acta §6 y acuerdos del apartado 9.
+![Publicaciones de Salud](imagenes/)
 
 ### 3.6 Moderación de contenidos
 
